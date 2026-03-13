@@ -16,6 +16,13 @@ Step 3:-
 python3 create_data.py --parent_folder ./train_data_main/ --dataset_name  mydataset --train_ratio 0.9
 ```
 
+Det Training Command
+
+```
+ python main.py -c paddlex/configs/modules/text_detection/PP-OCRv4_mobile_det.yaml  -o Global.mode=train  -o Global.dataset_dir=processed_det_dataset/
+```
+
+
 Step 4:- 
 
 ```
