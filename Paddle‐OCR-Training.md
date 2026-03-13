@@ -69,4 +69,10 @@ print(f"\n ^|^e All data saved in: {output_dataset_dir}")
 
 ```
 
+Rec Model Conversion
+
+```
+ mo --input_model mohan/paddle_ocr_onnx/inference.onnx --output_dir mohan/openvino_model --input_shape "[-1,3,48,-1]"
+```
+
 
