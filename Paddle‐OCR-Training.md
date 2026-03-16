@@ -82,4 +82,7 @@ Rec Model Conversion
  mo --input_model mohan/paddle_ocr_onnx/inference.onnx --output_dir mohan/openvino_model --input_shape "[-1,3,48,-1]"
 ```
 
-
+ONNX Model conversion
+```
+paddlex --paddle2onnx --paddle_model_dir inference/rec_v3_en_mobile/ --onnx_model_dir paddle_ocr.onnx --opset_version 11
+```
