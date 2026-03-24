@@ -84,5 +84,5 @@ Rec Model Conversion
 
 ONNX Model conversion
 ```
-paddlex --paddle2onnx --paddle_model_dir inference/rec_v3_en_mobile/ --onnx_model_dir paddle_ocr.onnx --opset_version 11
+ paddlex --paddle2onnx --paddle_model_dir output/best_accuracy/inference/ --onnx_model_dir det_paddle_ocr_onnx --opset_version 11
 ```
